@@ -1,0 +1,69 @@
+/* 전체 기본 설정 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+/* 메인 영역 */
+main {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* 메인 소개 문구 */
+.main-intro {
+  max-width: auto;
+  margin: 40px auto 40px;
+  padding: 0 40px;
+  text-align: left;
+}
+
+.main-intro h1 {
+  margin: 0 0 16px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #333333;
+}
+
+.main-intro p {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #809a78;
+}
+
+.main-intro a {
+  font-size: 17px;
+  font-weight: 500;
+  color: #809a78;
+  text-decoration: none;
+}
+
+.main-intro a:hover {
+  text-decoration: underline;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .main-intro {
+    margin: 70px auto 35px;
+  }
+
+  .main-intro h1 {
+    font-size: 30px;
+  }
+
+  .main-intro a {
+    font-size: 15px;
+  }
+}
